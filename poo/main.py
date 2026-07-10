@@ -1,4 +1,7 @@
 list =[10,23,45,22,12,56]
 
-s = sum(list)
-print(s)
+suma = sum(list)
+print(suma)
+
+longitud = len(list)
+print (longitud)
